@@ -1,4 +1,7 @@
 {
+  // scripts/ runs on Node.js; keep its types separate from browser code in src/.
+  // ESLint projectService also requires a tsconfig.json for scripts/.
+  // extends reuses root strict settings; override only Node-specific options.
   "extends": "../tsconfig.json",
   "compilerOptions": {
     "module": "NodeNext",
